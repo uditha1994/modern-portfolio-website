@@ -1127,3 +1127,15 @@ body {
     position: static;
     transform: none;
 }
+
+#theme-toggle,
+#theme-toggle-mobile {
+    transition: transform 0.3s ease;
+}
+
+/* Mobile menu controls */
+.flex.items-center.gap-3 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
